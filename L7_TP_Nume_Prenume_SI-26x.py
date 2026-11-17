@@ -7,7 +7,7 @@
 
    Universitatea Tehnica a Moldovei
    Facultatea Calculatoare, Informatica si Microelectronica
-   Disciplina: Tehnici de programare        Anul I, grupele SI-265 / SI-266
+   Disciplina: Tehnici de programare        Anul I, grupele SI-265
 
 ===============================================================================
 
